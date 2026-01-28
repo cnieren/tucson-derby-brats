@@ -1,0 +1,23 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Tucson Derby Brats'
+theme = 'ananke'
+
+[params]
+  # This is how Ananke looks for your custom CSS
+  custom_css = ["css/custom.css"]
+  
+  # If you have 0 posts, it can sometimes crash
+  featured_number = 0
+  
+  mainSections = [] # This tells Ananke there are no "blog" sections to list
+  
+  # This tells Hugo not to worry about empty taxonomy pages
+  disableKinds = ["taxonomy", "term"]
+
+[taxonomies]
+  # By leaving this empty, you tell Hugo not to look for tags/categories
+  
+# Ensure your build doesn't fail if a folder is empty
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

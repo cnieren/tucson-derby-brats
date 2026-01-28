@@ -1,0 +1,66 @@
+/* Import our Punk Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Montserrat:wght@400;700&display=swap');
+
+:root {
+  --void-black: #1A1A1B;
+  --prickly-pear: #FF00FF;
+  --caution-yellow: #FFF200;
+  --concrete-grey: #E2E2E2;
+  --neon-slime: #39FF14;
+}
+
+body {
+  background-color: var(--void-black);
+  color: var(--concrete-grey);
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  /* Subtle grain texture overlay */
+  background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+}
+
+/* Grungy Headers */
+h1, h2, h3, h4 {
+  font-family: 'Special Elite', cursive;
+  color: var(--prickly-pear);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0px rgba(0,0,0,1), 4px 4px 0px var(--caution-yellow);
+}
+
+/* Zine-style "Torn" Links */
+a {
+  color: var(--neon-slime);
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-bottom: 2px dashed var(--neon-slime);
+}
+
+a:hover {
+  background-color: var(--prickly-pear);
+  color: var(--void-black);
+  border-bottom: 2px solid var(--void-black);
+  transform: rotate(-1deg); /* Subtle punk tilt */
+}
+
+/* Recruitment Buttons */
+.button, .pa3.bg-blue { /* Targeting Ananke's default classes */
+  background-color: var(--prickly-pear) !important;
+  color: var(--void-black) !important;
+  font-family: 'Special Elite', cursive;
+  font-weight: bold;
+  border: 3px solid var(--void-black);
+  box-shadow: 5px 5px 0px var(--caution-yellow);
+  text-transform: uppercase;
+}
+
+.button:hover {
+  box-shadow: 2px 2px 0px var(--caution-yellow);
+  transform: translate(2px, 2px);
+}
+
+/* Image Styling - Halftone effect fallback */
+img {
+  border: 5px solid white;
+  box-shadow: 10px 10px 0px rgba(0,0,0,0.5);
+  filter: grayscale(20%) contrast(120%);
+}
