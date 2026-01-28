@@ -6,7 +6,7 @@ This is the official repository for the **Tucson Jr. Roller Derby** website. Bui
 To keep hosting costs at **$0/month** and performance high, we use:
 * **SSG:** [Hugo](https://gohugo.io/) (Extended Version)
 * **Theme:** Custom logic based on the **Ananke** framework.
-* **Hosting:** Cloudflare Pages (Auto-deploys on every `git push`).
+* **Hosting:** TBD (Auto-deploys on every `git push`).
 * **Forms/Payments:** Tally.so + Stripe.
 * **Styling:** Custom CSS featuring "Prickly Pear" Pink and "Void" Black.
 
@@ -18,12 +18,12 @@ To make changes to the site or add content, follow these steps:
 
 ### 1. Prerequisites
 You must have the **Hugo Extended** version installed (minimum v0.146.0).
-* **Mac:** `brew install hugo`
+* **Mac:** Install manually from [here](https://github.com/gohugoio/hugo/releases/latest)
 * **Windows:** `winget install hugo.hugo`
 
 ### 2. Clone the Repo
 ```bash
-git clone [https://github.com/](https://github.com/)[your-username]/tucson-derby-brats.git
+git clone [https://github.com/](https://github.com/)cnieren/tucson-derby-brats.git
 cd tucson-derby-brats
 ```
 
