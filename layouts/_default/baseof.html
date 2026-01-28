@@ -1,25 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>{{ .Title }} | {{ .Site.Title }}</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    {{ $style := resources.Get "css/custom.css" | minify }}
-    <link rel="stylesheet" href="{{ $style.Permalink }}">
-  </head>
-  <body class="bg-black white">
-    <header class="pa4">
-      <nav>
-        <a href="/" class="f3 fw9 prickly-pear no-underline uppercase">Tucson Derby Brats</a>
-      </nav>
-    </header>
 
-    <main>
-      {{ block "main" . }}{{ end }}
-    </main>
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ $style := resources.Get "css/custom.css" | minify }}
+  <link rel="stylesheet" href="{{ $style.Permalink }}">
+</head>
 
-    <footer class="pa4 tc mt5">
-      <p class="f6 grey">&copy; {{ now.Format "2006" }} Tucson Jr. Roller Derby</p>
-    </footer>
-  </body>
+<body class="bg-black white">
+  <header class="pa4 pb5-l">
+    <nav class="flex-column flex-row-ns justify-between items-center">
+      <a href="/" class="f2 fw9 prickly-pear no-underline uppercase dib mb3 mb0-ns">
+        Tucson Derby Brats
+      </a>
+
+      <div class="flex flex-wrap justify-center">
+        {{ range .Site.Menus.main }} <a href="{{ .URL | relURL }}"
+          class="menu-tab ph3 pv2 mh1 mb2 no-underline fw7 uppercase f5">
+          {{ .Name }}
+        </a>
+        {{ end }}
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="pa4 tc mt5">
+    <p class="f6 grey">&copy; {{ now.Format "2006" }} Tucson Jr. Roller Derby</p>
+  </footer>
+</body>
+
 </html>

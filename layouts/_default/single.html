@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="ph3 ph5-ns pv5">
+  <header class="mw7 center mb5 relative">
+    <div class="bg-prickly-pear pa3 rotate-1 shadow-5">
+      <h1 class="f1 white uppercase ma0">{{ .Title }}</h1>
+    </div>
+    <div class="tape-piece"></div>
+  </header>
+
+  <article class="mw7 center bg-white black pa4 pa5-ns shadow-5 rotate--1 zine-body">
+    <div class="lh-copy f4">
+      {{ .Content }}
+    </div>
+  </article>
+</div>
+{{ end }}

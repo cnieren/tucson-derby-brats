@@ -64,3 +64,85 @@ img {
   box-shadow: 10px 10px 0px rgba(0,0,0,0.5);
   filter: grayscale(20%) contrast(120%);
 }
+
+/* Hero Section Background */
+.hero-section {
+  background: linear-gradient(rgba(26, 26, 27, 0.7), rgba(26, 26, 27, 0.7)), 
+              url('/images/hero-skaters.jpg') no-repeat center center;
+  background-size: cover;
+  border-bottom: 8px solid var(--prickly-pear);
+}
+
+/* The "Zine" Paper Look for the Body */
+.zine-body {
+  background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  border: 2px solid #ddd;
+  position: relative;
+  margin-top: -50px; /* Overlaps the hero for that DIY feel */
+}
+
+.zine-body::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  width: 100px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.5); /* "Masking Tape" effect */
+  transform: rotate(-5deg);
+}
+
+/* Punk Button Refinement */
+.punk-button {
+  background-color: var(--caution-yellow);
+  color: var(--void-black);
+  font-family: 'Special Elite', cursive;
+  font-weight: bold;
+  text-decoration: none;
+  border: 4px solid var(--void-black);
+  box-shadow: 8px 8px 0px var(--prickly-pear);
+  transition: 0.1s;
+}
+
+.punk-button:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0px var(--prickly-pear);
+}
+
+.tape-piece {
+  position: absolute;
+  top: -10px;
+  right: 50%;
+  width: 120px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  transform: translateX(50%) rotate(2deg);
+  z-index: 10;
+}
+
+.rotate-1 { transform: rotate(1.5deg); }
+.rotate--1 { transform: rotate(-1.2deg); }
+
+.menu-tab {
+  background-color: var(--void-black);
+  color: var(--concrete-grey);
+  border: 2px solid var(--concrete-grey);
+  transition: 0.1s ease-in-out;
+  /* Making them look like hand-cut tabs */
+  clip-path: polygon(0% 0%, 100% 5%, 95% 100%, 5% 95%);
+}
+
+.menu-tab:hover {
+  background-color: var(--caution-yellow);
+  color: var(--void-black);
+  border-color: var(--void-black);
+  transform: scale(1.1) rotate(-2deg);
+  z-index: 10;
+}
+
+/* Active Page Highlight */
+.menu-tab:active, .menu-tab:focus {
+  background-color: var(--prickly-pear);
+  color: white;
+}

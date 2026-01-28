@@ -1,3 +1,25 @@
+# --- Hugo Specific ---
 public/
 resources/
 .hugo_build.lock
+hugo_stats.json
+
+# --- Security ---
+.env
+*.key
+*.pem
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editor Junk ---
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# --- Node/Dependencies (If you add them later) ---
+node_modules/
+dist/

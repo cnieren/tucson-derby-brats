@@ -20,4 +20,25 @@ theme = 'ananke'
   
 # Ensure your build doesn't fail if a folder is empty
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+
+[[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 10
+
+[[menu.main]]
+    name = "Join Us"
+    url = "/join-us/"
+    weight = 20
+
+[[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 30
+
+[[menu.main]]
+    name = "Sponsors"
+    url = "/sponsors/"
+    weight = 40
